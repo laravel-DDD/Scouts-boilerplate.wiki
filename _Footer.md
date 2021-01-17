@@ -1,1 +1,1 @@
-Laast aangepast op 17 Januari 2021 om 4u16
+Indien u een vraag hebt of er ontbreekt voel je vrij om een issue aan te maken of gebruik te maken van de discussions tab.
