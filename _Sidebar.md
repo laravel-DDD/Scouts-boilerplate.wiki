@@ -1,1 +1,2 @@
-- [Home](home.md)
+* [[Home]]
+  * [[Contributing]]
