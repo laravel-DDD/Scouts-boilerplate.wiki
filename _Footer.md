@@ -1,1 +1,1 @@
-Indien u een vraag hebt of er ontbreekt voel je vrij om een issue aan te maken of gebruik te maken van de discussions tab.
+Indien u een vraag hebt of er ontbreekt informatie voel je vrij om een issue aan te maken of gebruik te maken van de discussions tab.
