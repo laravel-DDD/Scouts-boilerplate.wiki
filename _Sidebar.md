@@ -1,3 +1,3 @@
 * [[Home]]
-  * [[API]]
-  * [[Community]]
+* [[API]]
+* [[Community]]
